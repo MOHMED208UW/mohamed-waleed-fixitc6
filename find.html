@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Help - FixIt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h2><a href="index.html" style="color: #3498db; text-decoration: none;">FixIt</a></h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="private.html">Private Issue</a></li>
+                    <li><a href="public.html">Public Issue</a></li>
+                    <li><a href="technician.html">Technicians</a></li>
+                    <li><a href="dashboard.html">Dashboard</a></li>
+                    <li><a href="help.html" class="active">Find Help</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>Find Help</h1>
+            <p>Connect with skilled professionals for your repair and maintenance needs</p>
+        </section>
+
+        <section class="help-categories">
+            <h2>Browse by Category</h2>
+            <div class="category-grid">
+                <div class="category-card" data-category="electronics">
+                    <div class="category-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                            <line x1="8" y1="21" x2="16" y2="21"></line>
+                            <line x1="12" y1="17" x2="12" y2="21"></line>
+                        </svg>
+                    </div>
+                    <h3>Electronics</h3>
+                    <p>Phone, tablet, laptop, and appliance repair specialists</p>
+                    <span class="worker-count">245 workers available</span>
+                </div>
+
+                <div class="category-card" data-category="plumbing">
+                    <div class="category-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16.882 8.274l-4.698-2.877A2 2 0 0 0 9.9 4.1L8.336 1.923a2 2 0 0 0-2.555.067L1.539 4.1a2 2 0 0 0-.647 1.647L4.082 8.274A2 2 0 0 0 5.18 9.647l3.282 3.163a2 2 0 0 0 2.555.067l4.242 2.91a2 2 0 0 0 .647-1.647l3.282-3.163a2 2 0 0 0-1.923-.577l-4.698 2.877A2 2 0 0 0 16.882 8.274z"></path>
+                        </svg>
+                    </div>
+                    <h3>Plumbing</h3>
+                    <p>Pipe, faucet, and drainage system experts</p>
+                    <span class="worker-count">189 workers available</span>
+                </div>
+
+                <div class="category-card" data-category="electrical">
+                    <div class="category-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="13 2 3 14 2 14 15 13 15 13 2"></polygon>
+                            <polygon points="13 22 3 22 3 22 4 13 4 13 22"></polygon>
+                            <line x1="8" y1="6" x2="8" y2="2"></line>
+                            <line x1="16" y1="6" x2="16" y2="2"></line>
+                        </svg>
+                    </div>
+                    <h3>Electrical</h3>
+                    <p>Wiring, lighting, and electrical system professionals</p>
+                    <span class="worker-count">156 workers available</span>
+                </div>
+
+                <div class="category-card" data-category="hvac">
+                    <div class="category-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M6 2l3 9h6l3-9"></path>
+                            <path d="M6 18h12"></path>
+                            <path d="M12 12h4"></path>
+                        </svg>
+                    </div>
+                    <h3>HVAC</h3>
+                    <p>Heating, ventilation, and air conditioning technicians</p>
+                    <span class="worker-count">203 workers available</span>
+                </div>
+
+                <div class="category-card" data-category="carpentry">
+                    <div class="category-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                        </svg>
+                    </div>
+                    <h3>Carpentry</h3>
+                    <p>Woodworking, furniture, and construction specialists</p>
+                    <span class="worker-count">178 workers available</span>
+                </div>
+
+                <div class="category-card" data-category="automotive">
+                    <div class="category-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="5" y="7" width="14" height="10" rx="2" ry="2"></rect>
+                            <path d="M5 17H3a2 2 0 0 1-2-2v-2a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-2"></path>
+                        </svg>
+                    </div>
+                    <h3>Automotive</h3>
+                    <p>Car repair, maintenance, and inspection services</p>
+                    <span class="worker-count">267 workers available</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-workers">
+            <h2>Featured Workers</h2>
+            <div class="workers-grid">
+                <div class="worker-card">
+                    <img src="https://picsum.photos/seed/worker1/300/300.jpg" alt="Worker" class="worker-photo">
+                    <div class="worker-info">
+                        <div class="worker-header">
+                            <h3>Michael Rodriguez</h3>
+                            <div class="worker-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-text">(4.9/5.0)</span>
+                            </div>
+                        </div>
+                        <p class="worker-specialty">Electronics & Appliance Repair</p>
+                        <p class="worker-experience">15+ years experience</p>
+                        <div class="worker-details">
+                            <div class="detail-item">
+                                <span class="label">Location:</span>
+                                <span class="value">Downtown District</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="label">Available:</span>
+                                <span class="value">Mon-Sat, 8AM-6PM</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="label">Response Time:</span>
+                                <span class="value">Within 2 hours</span>
+                            </div>
+                        </div>
+                        <div class="worker-skills">
+                            <h4>Skills</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Phone Repair</span>
+                                <span class="skill-tag">Laptop Repair</span>
+                                <span class="skill-tag">TV Repair</span>
+                                <span class="skill-tag">Appliance Service</span>
+                            </div>
+                        </div>
+                        <div class="worker-status">
+                            <span class="status-badge available">Available Now</span>
+                        </div>
+                        <button class="btn btn-primary contact-worker" data-worker="Michael Rodriguez">Contact Worker</button>
+                    </div>
+                </div>
+
+                <div class="worker-card">
+                    <img src="https://picsum.photos/seed/worker2/300/300.jpg" alt="Worker" class="worker-photo">
+                    <div class="worker-info">
+                        <div class="worker-header">
+                            <h3>Emily Chen</h3>
+                            <div class="worker-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-text">(4.7/5.0)</span>
+                            </div>
+                        </div>
+                        <p class="worker-specialty">Plumbing & HVAC Specialist</p>
+                        <p class="worker-experience">12+ years experience</p>
+                        <div class="worker-details">
+                            <div class="detail-item">
+                                <span class="label">Location:</span>
+                                <span class="value">Westside Area</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="label">Available:</span>
+                                <span class="value">24/7 Emergency</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="label">Response Time:</span>
+                                <span class="value">Within 1 hour</span>
+                            </div>
+                        </div>
+                        <div class="worker-skills">
+                            <h4>Skills</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Pipe Repair</span>
+                                <span class="skill-tag">Drain Cleaning</span>
+                                <span class="skill-tag">AC Installation</span>
+                                <span class="skill-tag">Heating Systems</span>
+                            </div>
+                        </div>
+                        <div class="worker-status">
+                            <span class="status-badge available">Available Now</span>
+                        </div>
+                        <button class="btn btn-primary contact-worker" data-worker="Emily Chen">Contact Worker</button>
+                    </div>
+                </div>
+
+                <div class="worker-card">
+                    <img src="https://picsum.photos/seed/worker3/300/300.jpg" alt="Worker" class="worker-photo">
+                    <div class="worker-info">
+                        <div class="worker-header">
+                            <h3>David Thompson</h3>
+                            <div class="worker-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-text">(4.8/5.0)</span>
+                            </div>
+                        </div>
+                        <p class="worker-specialty">Electrical & Construction Expert</p>
+                        <p class="worker-experience">20+ years experience</p>
+                        <div class="worker-details">
+                            <div class="detail-item">
+                                <span class="label">Location:</span>
+                                <span class="value">North District</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="label">Available:</span>
+                                <span class="value">Mon-Fri, 7AM-5PM</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="label">Response Time:</span>
+                                <span class="value">Within 3 hours</span>
+                            </div>
+                        </div>
+                        <div class="worker-skills">
+                            <h4>Skills</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Wiring</span>
+                                <span class="skill-tag">Lighting</span>
+                                <span class="skill-tag">Panel Installation</span>
+                                <span class="skill-tag">Construction</span>
+                            </div>
+                        </div>
+                        <div class="worker-status">
+                            <span class="status-badge busy">Currently Working</span>
+                        </div>
+                        <button class="btn btn-primary contact-worker" data-worker="David Thompson">Contact Worker</button>
+                    </div>
+                </div>
+
+                <div class="worker-card">
+                    <img src="https://picsum.photos/seed/worker4/300/300.jpg" alt="Worker" class="worker-photo">
+                    <div class="worker-info">
+                        <div class="worker-header">
+                            <h3>Sarah Martinez</h3>
+                            <div class="worker-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-text">(4.6/5.0)</span>
+                            </div>
+                        </div>
+                        <p class="worker-specialty">Automotive & General Repair</p>
+                        <p class="worker-experience">8+ years experience</p>
+                        <div class="worker-details">
+                            <div class="detail-item">
+                                <span class="label">Location:</span>
+                                <span class="value">Eastside Area</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="label">Available:</span>
+                                <span class="value">Mon-Sat, 9AM-7PM</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="label">Response Time:</span>
+                                <span class="value">Within 4 hours</span>
+                            </div>
+                        </div>
+                        <div class="worker-skills">
+                            <h4>Skills</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Engine Repair</span>
+                                <span class="skill-tag">Brake Service</span>
+                                <span class="skill-tag">Auto Diagnostics</span>
+                                <span class="skill-tag">General Maintenance</span>
+                            </div>
+                        </div>
+                        <div class="worker-status">
+                            <span class="status-badge available">Available Now</span>
+                        </div>
+                        <button class="btn btn-primary contact-worker" data-worker="Sarah Martinez">Contact Worker</button>
+                    </div>
+                </div>
+
+                <div class="worker-card">
+                    <img src="https://picsum.photos/seed/worker5/300/300.jpg" alt="Worker" class="worker-photo">
+                    <div class="worker-info">
+                        <div class="worker-header">
+                            <h3>James Wilson</h3>
+                            <div class="worker-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-text">(4.5/5.0)</span>
+                            </div>
+                        </div>
+                        <p class="worker-specialty">Carpentry & Home Repair</p>
+                        <p class="worker-experience">18+ years experience</p>
+                        <div class="worker-details">
+                            <div class="detail-item">
+                                <span class="label">Location:</span>
+                                <span class="value">South District</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="label">Available:</span>
+                                <span class="value">Mon-Sat, 7AM-6PM</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="label">Response Time:</span>
+                                <span class="value">Within 2 hours</span>
+                            </div>
+                        </div>
+                        <div class="worker-skills">
+                            <h4>Skills</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Furniture Repair</span>
+                                <span class="skill-tag">Woodworking</span>
+                                <span class="skill-tag">Home Renovation</span>
+                                <span class="skill-tag">Painting</span>
+                            </div>
+                        </div>
+                        <div class="worker-status">
+                            <span class="status-badge available">Available Now</span>
+                        </div>
+                        <button class="btn btn-primary contact-worker" data-worker="James Wilson">Contact Worker</button>
+                    </div>
+                </div>
+
+                <div class="worker-card">
+                    <img src="https://picsum.photos/seed/worker6/300/300.jpg" alt="Worker" class="worker-photo">
+                    <div class="worker-info">
+                        <div class="worker-header">
+                            <h3>Lisa Anderson</h3>
+                            <div class="worker-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-text">(4.9/5.0)</span>
+                            </div>
+                        </div>
+                        <p class="worker-specialty">Appliance & HVAC Technician</p>
+                        <p class="worker-experience">10+ years experience</p>
+                        <div class="worker-details">
+                            <div class="detail-item">
+                                <span class="label">Location:</span>
+                                <span class="value">Central District</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="label">Available:</span>
+                                <span class="value">24/7 Emergency</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="label">Response Time:</span>
+                                <span class="value">Within 1 hour</span>
+                            </div>
+                        </div>
+                        <div class="worker-skills">
+                            <h4>Skills</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Refrigerator Repair</span>
+                                <span class="skill-tag">Washer/Dryer Service</span>
+                                <span class="skill-tag">AC Repair</span>
+                                <span class="skill-tag">Furnace Service</span>
+                            </div>
+                        </div>
+                        <div class="worker-status">
+                            <span class="status-badge available">Available Now</span>
+                        </div>
+                        <button class="btn btn-primary contact-worker" data-worker="Lisa Anderson">Contact Worker</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="search-section">
+            <h2>Search for Workers</h2>
+            <div class="search-container">
+                <div class="search-form">
+                    <input type="text" id="searchInput" placeholder="Search by name, skill, or location...">
+                    <button class="btn btn-primary" id="searchBtn">Search</button>
+                </div>
+                <div class="search-filters">
+                    <div class="filter-group">
+                        <label for="categoryFilter">Category:</label>
+                        <select id="categoryFilter">
+                            <option value="all">All Categories</option>
+                            <option value="electronics">Electronics</option>
+                            <option value="plumbing">Plumbing</option>
+                            <option value="electrical">Electrical</option>
+                            <option value="hvac">HVAC</option>
+                            <option value="carpentry">Carpentry</option>
+                            <option value="automotive">Automotive</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="locationFilter">Location:</label>
+                        <input type="text" id="locationFilter" placeholder="Enter location...">
+                    </div>
+                    <div class="filter-group">
+                        <label for="availabilityFilter">Availability:</label>
+                        <select id="availabilityFilter">
+                            <option value="all">Any Time</option>
+                            <option value="emergency">24/7 Emergency</option>
+                            <option value="weekdays">Weekdays Only</option>
+                            <option value="weekends">Weekends Only</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="ratingFilter">Minimum Rating:</label>
+                        <select id="ratingFilter">
+                            <option value="0">Any Rating</option>
+                            <option value="4">4+ Stars</option>
+                            <option value="4.5">4.5+ Stars</option>
+                            <option value="5">5 Stars Only</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>FixIt</h3>
+                <p>Smart Issue Reporting Platform</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="private.html">Report Private Issue</a></li>
+                    <li><a href="public.html">Report Public Issue</a></li>
+                    <li><a href="dashboard.html">Dashboard</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Email: info@fixit.com</p>
+                <p>Phone: (123) 456-7890</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 FixIt. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="notification" class="notification"></div>
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Contact Worker</h2>
+                <span class="close-modal">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="worker-summary">
+                    <img id="modalWorkerPhoto" src="" alt="Worker" class="modal-worker-photo">
+                    <div class="modal-worker-info">
+                        <h3 id="modalWorkerName">-</h3>
+                        <p id="modalWorkerSpecialty">-</p>
+                        <div class="modal-worker-rating">
+                            <span class="stars" id="modalWorkerRating">-</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <div class="form-group">
+                        <label for="contactMessage">Your Message</label>
+                        <textarea id="contactMessage" placeholder="Describe your issue or requirement..."></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactMethod">Contact Preference</label>
+                        <select id="contactMethod">
+                            <option value="phone">Phone Call</option>
+                            <option value="email">Email</option>
+                            <option value="text">Text Message</option>
+                            <option value="app">In-App Message</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="urgencyLevel">Urgency Level</label>
+                        <select id="urgencyLevel">
+                            <option value="low">Low - Within a week</option>
+                            <option value="medium">Medium - Within 3 days</option>
+                            <option value="high">High - Within 24 hours</option>
+                            <option value="emergency">Emergency - As soon as possible</option>
+                        </select>
+                    </div>
+                    <button class="btn btn-primary" id="sendContactBtn">Send Request</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
